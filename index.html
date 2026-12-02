@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
-/* Layout: left-aligned editorial column, a booking-tag style header, one long reading flow with a filterable matrix and five full chat transcripts as the proof. */
+/* Layout: left-aligned editorial column, a booking-tag style header, one long reading flow with a filterable matrix and six full chat transcripts as the proof. */
 :root {
   --bg: #f2f6f5;
   --surface: #ffffff;
@@ -92,6 +92,7 @@ a { color: var(--accent); }
 .ico-tile.sm { width: 40px; height: 40px; border-radius: 11px; }
 .ico-tile.urgent { background: var(--urgent-soft); color: var(--urgent); }
 .ico-tile.high { background: var(--high-soft); color: var(--high); }
+.ico-tile.normal { background: var(--normal-soft); color: var(--normal); }
 .ico { width: 60%; height: 60%; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 @media (max-width: 760px) { .hero-top { grid-template-columns: minmax(0, 1fr); } .art { max-width: 420px; } }
 
@@ -214,6 +215,7 @@ footer { margin-top: 24px; padding-top: 22px; border-top: 1px solid var(--line);
   <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3C12 3 5 11 5 15a7 7 0 0 0 14 0c0-4-7-12-7-12z"/></symbol>
   <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M11 3l1.8 5.2L18 10l-5.2 1.8L11 17l-1.8-5.2L4 10l5.2-1.8z"/><path d="M19 16v4M17 18h4"/></symbol>
   <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4.5h6M9 11l1.5 1.5L14 9M9 17h6"/></symbol>
 </svg>
 
 <div class="wrap">
@@ -227,7 +229,7 @@ footer { margin-top: 24px; padding-top: 22px; border-top: 1px solid var(--line);
       <div class="hero-copy">
         <div class="label">Guest support playbook</div>
         <h1>The Haven Apartments</h1>
-        <p class="lede">A working playbook for running guest support at a two bedroom short term rental in Lagos. It covers how a message is handled from first reply to closed ticket, who gets called when something breaks, and five full guest scenarios written out message by message.</p>
+        <p class="lede">A working playbook for running guest support at a two bedroom short term rental in Lagos. It covers how a message is handled from first reply to closed ticket, who gets called when something breaks, and six full guest scenarios written out message by message.</p>
       </div>
       <svg class="art" viewBox="0 0 400 360" role="img" aria-label="Illustration of an apartment building at sunset beside a palm tree">
         <rect class="sky" x="0" y="0" width="400" height="360"/>
@@ -374,8 +376,8 @@ footer { margin-top: 24px; padding-top: 22px; border-top: 1px solid var(--line);
   <section id="scenarios">
     <div class="sec-head">
       <div class="label">Part three</div>
-      <h2>Five guest scenarios</h2>
-      <p>Each one is a sample conversation that follows the workflow from the first message to the closed ticket. Dashed teal boxes are internal messages the guest never sees.</p>
+      <h2>Six scenarios</h2>
+      <p>Each one is a sample conversation that follows the workflow from the first message to the closed ticket. Dashed teal boxes are internal messages the guest or owner never sees.</p>
     </div>
 
     <nav class="jump" aria-label="Scenarios">
@@ -384,12 +386,13 @@ footer { margin-top: 24px; padding-top: 22px; border-top: 1px solid var(--line);
       <a href="#s3"><span class="ico-tile sm urgent"><svg class="ico"><use href="#i-drop"/></svg></span><span class="label">Scenario 3</span><span class="j-title">Water leak in the bathroom</span><span class="pill urgent">Urgent</span></a>
       <a href="#s4"><span class="ico-tile sm high"><svg class="ico"><use href="#i-sparkle"/></svg></span><span class="label">Scenario 4</span><span class="j-title">Unclean on arrival, refund asked</span><span class="pill high">High</span></a>
       <a href="#s5"><span class="ico-tile sm high"><svg class="ico"><use href="#i-bolt"/></svg></span><span class="label">Scenario 5</span><span class="j-title">Power outage, generator down</span><span class="pill high">High</span></a>
+      <a href="#s6"><span class="ico-tile sm normal"><svg class="ico"><use href="#i-clipboard"/></svg></span><span class="label">Scenario 6</span><span class="j-title">Onboarding a new property owner</span><span class="pill normal">Normal</span></a>
     </nav>
 
     <!-- Scenario 1 -->
     <article class="scn" id="s1">
       <div class="scn-head">
-        <span class="label">Scenario 1 of 5</span>
+        <span class="label">Scenario 1 of 6</span>
         <div class="row"><span class="ico-tile high"><svg class="ico"><use href="#i-wifi"/></svg></span><h3>WiFi not working</h3><span class="pill high">Priority: High</span></div>
         <p>A guest has just arrived and needs to work tonight. Basic troubleshooting first, escalation only when it fails.</p>
       </div>
@@ -427,7 +430,7 @@ footer { margin-top: 24px; padding-top: 22px; border-top: 1px solid var(--line);
     <!-- Scenario 2 -->
     <article class="scn" id="s2">
       <div class="scn-head">
-        <span class="label">Scenario 2 of 5</span>
+        <span class="label">Scenario 2 of 6</span>
         <div class="row"><span class="ico-tile urgent"><svg class="ico"><use href="#i-lock"/></svg></span><h3>Locked out at night</h3><span class="pill urgent">Priority: Urgent</span></div>
         <p>Guests are standing outside with luggage at 10:48 PM. Speed matters, but so does checking who is asking for access.</p>
       </div>
@@ -460,7 +463,7 @@ footer { margin-top: 24px; padding-top: 22px; border-top: 1px solid var(--line);
     <!-- Scenario 3 -->
     <article class="scn" id="s3">
       <div class="scn-head">
-        <span class="label">Scenario 3 of 5</span>
+        <span class="label">Scenario 3 of 6</span>
         <div class="row"><span class="ico-tile urgent"><svg class="ico"><use href="#i-drop"/></svg></span><h3>Water leak in the bathroom</h3><span class="pill urgent">Priority: Urgent</span></div>
         <p>Water is spreading across the floor. The guest needs clear safety instructions before anything else.</p>
       </div>
@@ -491,7 +494,7 @@ footer { margin-top: 24px; padding-top: 22px; border-top: 1px solid var(--line);
     <!-- Scenario 4 -->
     <article class="scn" id="s4">
       <div class="scn-head">
-        <span class="label">Scenario 4 of 5</span>
+        <span class="label">Scenario 4 of 6</span>
         <div class="row"><span class="ico-tile high"><svg class="ico"><use href="#i-sparkle"/></svg></span><h3>Unclean on arrival, refund requested</h3><span class="pill high">Priority: High</span></div>
         <p>An unhappy guest asks for money back. Support fixes what it can, collects evidence and passes the refund decision to the right person.</p>
       </div>
@@ -522,7 +525,7 @@ footer { margin-top: 24px; padding-top: 22px; border-top: 1px solid var(--line);
     <!-- Scenario 5 -->
     <article class="scn" id="s5">
       <div class="scn-head">
-        <span class="label">Scenario 5 of 5</span>
+        <span class="label">Scenario 5 of 6</span>
         <div class="row"><span class="ico-tile high"><svg class="ico"><use href="#i-bolt"/></svg></span><h3>Power outage, generator down</h3><span class="pill high">Priority: High</span></div>
         <p>A Lagos evening in the heat with no lights and no AC. Support works out whether it is the area or the apartment before sending anyone out.</p>
       </div>
@@ -551,6 +554,44 @@ footer { margin-top: 24px; padding-top: 22px; border-top: 1px solid var(--line);
         </dl>
       </div>
       <div class="shows"><span class="label">What this shows</span><p>Local knowledge. In Lagos, power is part of the guest experience, so the playbook plans for it and the follow up fixes the cause, not just the night.</p></div>
+    </article>
+
+    <!-- Scenario 6 -->
+    <article class="scn" id="s6">
+      <div class="scn-head">
+        <span class="label">Scenario 6 of 6</span>
+        <div class="row"><span class="ico-tile normal"><svg class="ico"><use href="#i-clipboard"/></svg></span><h3>Onboarding a new property owner</h3><span class="pill normal">Priority: Normal</span></div>
+        <p>A new owner has just signed up and wants their apartment live. Support collects everything the team needs, keeps the owner informed and spots early when they start losing patience.</p>
+      </div>
+      <p class="precheck"><b>Checked first</b>Ngozi, owner of one 2 bedroom apartment, signed this morning, onboarding checklist opened, nothing received yet.</p>
+      <div class="thread" aria-label="Owner onboarding scenario conversation">
+        <div class="msg gap">Day 1</div>
+        <div class="msg host"><span class="meta">Guest support · 10:05 AM · Email</span>
+          <p>Hi Ngozi, welcome, and thank you for choosing us. To get your apartment ready, we need three things from you: photos of every room, the property details (WiFi, appliances, house rules and check in steps), and access so we can manage your listing.</p>
+          <p>Please do not send any passwords. Add us through the platform's own co host or invite option and I'll guide you through it. Once we have everything, our team prepares the listing and I'll update you at each step. A reply with whatever you have today is a good start.</p>
+        </div>
+        <div class="msg guest"><span class="meta">Owner · 2:30 PM</span><p>Sent the property details. Photos are with my photographer, coming soon.</p></div>
+        <div class="msg memo"><span class="meta">Internal · 2:45 PM · To onboarding team</span><p>New owner Ngozi, 2 bedroom apartment. Property details received and filed. Photos expected within 2 days. Access invite not yet sent. I'll chase both and update you tomorrow.</p></div>
+        <div class="msg gap">Day 2</div>
+        <div class="msg host"><span class="meta">Guest support · 9:00 AM</span><p>Good morning Ngozi. Thank you for the details, they're filed. I've sent the access invite to your email with the steps. Could you accept it today? Photos can follow when your photographer is done.</p></div>
+        <div class="msg gap">Day 3</div>
+        <div class="msg guest"><span class="meta">Owner · 5:10 PM</span><p>Still waiting to hear when my listing goes live. This is taking long.</p></div>
+        <div class="msg memo"><span class="meta">Internal · 5:15 PM · To manager</span><p>Heads up: Ngozi is getting impatient (day 3, listing not yet live). The cause is the missing photos, which are due tomorrow. I've told her exactly what is outstanding and promised an update by noon. Please be aware in case she contacts you directly.</p></div>
+        <div class="msg host"><span class="meta">Guest support · 5:20 PM</span><p>Ngozi, I understand, and thank you for telling me. The only item we're waiting on is the photos. As soon as they arrive, the team can start, and I'll message you by noon tomorrow with where we are, whatever the situation.</p></div>
+        <div class="msg gap">Day 4</div>
+        <div class="msg host"><span class="meta">Guest support · 11:40 AM</span><p>Photos received, thank you. Everything is now with the team, and I'll let you know when your listing is ready for your approval.</p></div>
+      </div>
+      <div class="ticket">
+        <div class="ticket-head">Ticket record · Closed</div>
+        <dl>
+          <dt>Issue</dt><dd>New owner onboarding, with a delay in photos and an impatient owner.</dd>
+          <dt>Action taken</dt><dd>Listed exactly what was needed, asked for access through the platform and never for passwords, filed every item as it arrived, and gave the owner a time for the next update.</dd>
+          <dt>Person contacted</dt><dd>Onboarding team and manager.</dd>
+          <dt>Resolution</dt><dd>All items received by day 4 and handed to the team.</dd>
+          <dt>Follow up</dt><dd>Send the listing to the owner for approval. Add a photo reminder to the day 2 welcome message.</dd>
+        </dl>
+      </div>
+      <div class="shows"><span class="label">What this shows</span><p>Clear requests up front, safe access, honest updates, and a same day flag to the manager when an owner starts to lose patience.</p></div>
     </article>
   </section>
 
